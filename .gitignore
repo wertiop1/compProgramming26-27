@@ -1,0 +1,84 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+
+# C and C++ build products
+build/
+bin/
+obj/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.dylib
+*.gch
+*.pch
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+
+# Local contest runs (USACO file I/O and redirected stdin/stdout)
+*.out
+input.txt
+output.txt
+error.txt
+.cph/
+
+# Common extensionless executables next to solutions
+problems/**/main
+problems/**/solve
+problems/**/[A-Z]
+problems/**/[A-Z][0-9]
+!problems/**/main/
+!problems/**/solve/
+!problems/**/[A-Z]/
+!problems/**/[A-Z][0-9]/
+
+# Keep saved test cases, including expected output
+!**/tests/**/*.out
+!**/samples/**/*.out
+!**/tests/**/input.txt
+!**/tests/**/output.txt
+!**/samples/**/input.txt
+!**/samples/**/output.txt
+
+# CMake and Ninja
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+
+# Local editor and Xcode state
+.idea/
+.vscode/
+.cache/clangd/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.swp
+*~
