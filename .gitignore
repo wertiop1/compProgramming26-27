@@ -27,6 +27,7 @@ cmake-build-*/
 
 # Local contest runs (USACO file I/O and redirected stdin/stdout)
 *.out
+*.in
 input.txt
 output.txt
 error.txt
